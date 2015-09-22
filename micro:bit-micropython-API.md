@@ -44,13 +44,13 @@ pin.is_touched() # returns boolean
 
 ### `microbit.Image` class
 
-**Note:** sometimes you won't need to create one of these yourself - you can access the image shown on the display directly with `microbit.display.image`. `microbit.display.image` is just an instance of `microbit.Image`, so you can use all of the same methods.
+**Note:** you don't always need to create one of these yourself - you can access the image shown on the display directly with `microbit.display.image`. `microbit.display.image` is just an instance of `microbit.Image`, so you can use all of the same methods.
 
 ```python
 # constructor overloads:
-image = Image() # creates an empty 5x5 image
-image = Image('0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0') # another way to create an image - each character in the string represents an LED - 0 is off and 1 is on.
-image = Image(width, height, buffer) # initialises an Image with the specified width and height. The buffer should be an array of length width * height
+image = microbit.Image() # creates an empty 5x5 image
+image = microbit.Image('0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0') # another way to create an image - each character in the string represents an LED - 0 is off and 1 is on.
+image = microbit.Image(width, height, buffer) # initialises an Image with the specified width and height. The buffer should be an array of length width * height
 
 # methods
 image.get_width() # returns the image's width (most often 5)
@@ -63,21 +63,35 @@ image.shift_up(n) # shifts the picture up 'n' times.
 image.shift_down(n) # shifts the picture down 'n' times.
 
 # constants (currently, just lots of images)
-Image.HEART
-Image.HEART_SMALL
-Image.HAPPY
-Image.SAD
-Image.CONFUSED
-Image.ANGRY
-Image.ASLEEP
-Image.SURPRISED
-Image.YES
-Image.NO
-Image.CLOCK12 # clock at 12 o' clock
-Image.CLOCK11
+microbit.Image.HEART
+microbit.Image.HEART_SMALL
+microbit.Image.HAPPY
+microbit.Image.SAD
+microbit.Image.CONFUSED
+microbit.Image.ANGRY
+microbit.Image.ASLEEP
+microbit.Image.SURPRISED
+microbit.Image.YES
+microbit.Image.NO
+microbit.Image.CLOCK12 # clock at 12 o' clock
+microbit.Image.CLOCK11
 ... # many clocks (Image.CLOCKn)
-Image.CLOCK1 # clock at 1 o'clock
-Image.ARROW_N
-... # arrows pointing N, NE, E, SE, S, SW, W, NW (Image.ARROW_direction)
-Image.ARROW_NW
+microbit.Image.CLOCK1 # clock at 1 o'clock
+microbit.Image.ARROW_N
+... # arrows pointing N, NE, E, SE, S, SW, W, NW (microbit.Image.ARROW_direction)
+microbit.Image.ARROW_NW
+```
+
+### `microbit.display` object
+
+```
+microbit.display.image # this is a MicroBitImage object - changes to this will directly affect the display
+microbit.display.set_brightness(int) # sets the brightness of the display (between 0 and 255, inclusive)
+microbit.display.set_display_mode(0 or 1) # chooses whether the display is B&W (0) or Greyscale (1) TODO: this API could be nicer.
+microbit.display.print(string, delay=400) # prints the string to the display one character at a time
+microbit.display.print(MicroBitImage, delay=400) # prints the image to the screen.
+microbit.display.scroll(string, delay=400) # scrolls a string across the display (more exciting than microbit.display.print)
+microbit.display.scroll(MicroBitImage, delay=400, stride=-1) # scrolls an image bigger than 5x5 across the screen
+microbit.display.animate(image, delay, stride, start, async, repeat) # this is about to change soon
+microbit.display.clear() # clears the display
 ```
