@@ -1,3 +1,5 @@
+(Written by Nicholas Tollervey)
+
 The API should be Pythonic yet pragmatic. We formulated the following heuristics at PyCon UK 2015.
 
 * If there is only one of a certain type of hardware, we instantiate it and make the resulting object available under the `microbit` namespace. E.g. `microbit.compass`.
