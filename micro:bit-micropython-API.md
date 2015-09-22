@@ -84,7 +84,7 @@ microbit.Image.ARROW_NW
 
 ### `microbit.display` object
 
-```
+```python
 microbit.display.image # this is a MicroBitImage object - changes to this will directly affect the display
 microbit.display.set_brightness(int) # sets the brightness of the display (between 0 and 255, inclusive)
 microbit.display.set_display_mode(0 or 1) # chooses whether the display is B&W (0) or Greyscale (1) TODO: this API could be nicer.
