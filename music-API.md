@@ -1,20 +1,60 @@
-Based on suggestions from Nicholas, this is the planned music API - I plan to start with an implementation that is purely blocking, as a proof of concept, and then add the wait parameter.
+This is the planned music API - we plan to start with an implementation that is purely blocking, as a proof of concept, and then add the wait parameter.
 
-#### `music.play(pin, note, wait = True)`
+## Musical DSL
 
-Plays a note, specified in the following way:
+An individual note is specified thus:
 
 `NOTE[octave][:duration]`
 
-If wait is set to true, this function is blocking.
+For example, `A1:4` refers to the note "A" in octave 1 that lasts for four ticks (a tick is an arbitrary length of time defined by a tempo setting - see below).
 
-#### `music.pitch(pin, frequency, duration_ms, wait = True)`
+**Note names are case-insensitive.**
 
-Plays a 'note' at the frequency specified for the specified number of milliseconds. 
+The `octave` and `duration` parameters are states that carry over to subsequent notes until re-specified.
 
-#### `music.tune(pin, notes, wait = True, loop = False)`
+For example, if 4 ticks is a crotchet, the following list is crotchet, quaver, quaver, crotchet based arpeggio: 
 
-Plays a tune, specified as a list of notes (as defined in `music.play`).
+`['c1:4', 'e:2', 'g', 'c2:4']`
+
+## Functions
+
+#### `music.set_tempo(ticks=4, bpm=120)`
+
+Sets the approximate tempo for playback.
+
+A number of ticks (expressed as an integer) are to be played at a certain frequency per minute (expressed as the more familiar BPM - beats per minute - also as an integer).
+
+Suggested default values allow the following useful behaviour:
+
+* `music.set_tempo()` - reset the tempo to default of ticks = 4, bpm = 120
+* `music.set_tempo(ticks=8)` - change the "definition" of a beat
+* `music.set_tempo(bpm=180)` - just change the tempo
+
+#### `music.get_tempo()`
+
+Gets the current tempo as a tuple of integers: `(ticks, bpm)`.
+
+#### `music.note(pin, note, wait=True)`
+
+Plays a note, specified as a string containing the musical DSL defined above (e.g. `'c1:4'`).
+
+If `wait` is set to `True`, this function is blocking.
+
+#### `music.pitch(pin, frequency, duration_ms=None, wait=True)`
+
+Plays a pitch at the integer frequency given for the specified number of milliseconds. For example, if the frequency is set to 440 and the duration to 1000 then we hear a standard concert A for one second.
+
+If `wait` is set to `True`, this function is blocking.
+
+If no duration is given the pitch is played continuously until either the blocking call is interrupted or, in the case of a background call, a new frequency is set or `stop` is called (see below).
+
+#### `music.tune(pin, notes, wait=True, loop=False)`
+
+Plays a tune, specified as a list of notes (as defined in the section on the musical DSL, above).
+
+If `wait` is set to `True`, this function is blocking.
+
+If `loop` is set to `True`, the tune repeats until `stop` is called (see below) or the blocking call is interrupted.
 
 #### `music.stop(pin)`
 
