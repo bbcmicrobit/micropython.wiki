@@ -40,13 +40,13 @@ Plays a note, specified as a string containing the musical DSL defined above (e.
 
 If `wait` is set to `True`, this function is blocking.
 
-#### `music.pitch(pin, frequency, duration_ms=None, wait=True)`
+#### `music.pitch(pin, frequency, length=None, wait=True)`
 
-Plays a pitch at the integer frequency given for the specified number of milliseconds. For example, if the frequency is set to 440 and the duration to 1000 then we hear a standard concert A for one second.
+Plays a pitch at the integer frequency given for the specified number of milliseconds. For example, if the frequency is set to 440 and the length to 1000 then we hear a standard concert A for one second.
 
 If `wait` is set to `True`, this function is blocking.
 
-If no duration is given the pitch is played continuously until either the blocking call is interrupted or, in the case of a background call, a new frequency is set or `stop` is called (see below).
+If no length is given the pitch is played continuously until either the blocking call is interrupted or, in the case of a background call, a new frequency is set or `stop` is called (see below).
 
 #### `music.tune(pin, notes, wait=True, loop=False)`
 
