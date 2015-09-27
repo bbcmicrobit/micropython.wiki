@@ -5,29 +5,27 @@
 There are a few functions available directly:
 
 ```python
-microbit.panic() # makes the micro:bit enter panic mode (this usually happens when the DAL runs out of memory, and causes a sad face to be drawn on the display)
-microbit.random(n) # returns a pseudo-random number between 0 and n
+microbit.panic([error_code]) # makes the micro:bit enter panic mode (this usually happens when the DAL runs out of memory, and causes a sad face to be drawn on the display)
+microbit.random(n) # returns a pseudo-random number between 0 and n-1
 microbit.reset() # resets the micro:bit
 microbit.system_time() # returns the number of milliseconds since the micro:bit was last switched on.
 ```
 
-### `microbit.io` module
+### Pins
 
-**Warning:** This module is going to change _very_ soon.
+> Provide digital and analog input and output functionality, for the pins in the connector. Some pins are connected internally to the I/O that drives the LED matrix and the buttons. 
 
-> Provides digital and analog input and output functionality, for the pins in the connector. This doesn't provide any access to the I/O that drives the LED matrix, or the buttons. 
-
-Contains objects for each pin available to the user:
+Each pin is provided as an object directly in the `microbit` module.  This keeps the API relatively flat, making it very easy to use.
 
 ```python
-microbit.io.P0
-microbit.io.P1
+microbit.pin0
+microbit.pin1
 ...
-microbit.io.P15
-microbit.io.P16
+microbit.pin15
+microbit.pin16
 # warning: P17-P18 (inclusive) are unavailable.
-microbit.io.P19
-microbit.io.P20
+microbit.pin19
+microbit.pin20
 ```
 
 Each of these pins are instances of the MicroBitPin class, which offers the following API:
@@ -92,6 +90,6 @@ microbit.display.print(string, delay=400) # prints the string to the display one
 microbit.display.print(MicroBitImage, delay=400) # prints the image to the screen.
 microbit.display.scroll(string, delay=400) # scrolls a string across the display (more exciting than microbit.display.print)
 microbit.display.scroll(MicroBitImage, delay=400, stride=-1) # scrolls an image bigger than 5x5 across the screen
-microbit.display.animate(image, delay, stride, start, async, repeat) # this is about to change soon
+microbit.display.animate(image, delay, stride, start, wait=True, loop=False)
 microbit.display.clear() # clears the display
 ```
