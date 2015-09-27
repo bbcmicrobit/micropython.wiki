@@ -2,13 +2,15 @@
 
 ## `microbit` module
 
+Everything lives in the `microbit` module.  For ease of use it's recommended to do `from microbit import *`.  The below documentation assumes you have done this.
+
 There are a few functions available directly:
 
 ```python
-microbit.panic([error_code]) # makes the micro:bit enter panic mode (this usually happens when the DAL runs out of memory, and causes a sad face to be drawn on the display)
-microbit.random(n) # returns a pseudo-random number between 0 and n-1
-microbit.reset() # resets the micro:bit
-microbit.system_time() # returns the number of milliseconds since the micro:bit was last switched on.
+random(n) # returns a pseudo-random number between 0 and n-1
+running_time() # returns the number of milliseconds since the micro:bit was last switched on.
+panic([error_code]) # makes the micro:bit enter panic mode (this usually happens when the DAL runs out of memory, and causes a sad face to be drawn on the display)
+reset() # resets the micro:bit
 ```
 
 ### Pins
@@ -18,78 +20,96 @@ microbit.system_time() # returns the number of milliseconds since the micro:bit 
 Each pin is provided as an object directly in the `microbit` module.  This keeps the API relatively flat, making it very easy to use.
 
 ```python
-microbit.pin0
-microbit.pin1
+pin0
+pin1
 ...
-microbit.pin15
-microbit.pin16
+pin15
+pin16
 # warning: P17-P18 (inclusive) are unavailable.
-microbit.pin19
-microbit.pin20
+pin19
+pin20
 ```
 
 Each of these pins are instances of the MicroBitPin class, which offers the following API:
 
 ```python
-pin.set_digital_value(1 or 0)
-pin.get_digital_value() # returns either 1 or 0
-pin.set_analog_value(0 <= x <= 255)
-pin.get_analog_value() # returns the current analog value of the pin as an integer between 0 and 255
-pin.set_analog_period(int) # sets the period of the PWM output of the pin in milliseconds (see https://en.wikipedia.org/wiki/Pulse-width_modulation)
+pin.write_digital(value) # value can be 0, 1, False, True
+pin.read_digital() # returns either 1 or 0
+pin.write_analog(value) # value is between 0 and 1023 (or should it be floating point between 0 and 1?)
+pin.read_analog() # returns an integer between 0 and 1023 (or should it be between 0 and 1?)
 pin.set_analog_period_us(int) # sets the period of the PWM output of the pin in microseconds (see https://en.wikipedia.org/wiki/Pulse-width_modulation)
 pin.is_touched() # returns boolean
 ```
 
 ### `microbit.Image` class
 
-**Note:** you don't always need to create one of these yourself - you can access the image shown on the display directly with `microbit.display.image`. `microbit.display.image` is just an instance of `microbit.Image`, so you can use all of the same methods.
+**Note:** you don't always need to create one of these yourself - you can access the image shown on the display directly with `display.image`. `display.image` is just an instance of `Image`, so you can use all of the same methods.
 
 ```python
 # constructor overloads:
-image = microbit.Image() # creates an empty 5x5 image
-image = microbit.Image('0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0') # another way to create an image - each character in the string represents an LED - 0 is off and 1 is on.
-image = microbit.Image(width, height, buffer) # initialises an Image with the specified width and height. The buffer should be an array of length width * height
+image = Image() # creates an empty 5x5 image
+image = Image('0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0\n0 0 0 0 0') # create an image from a string - each character in the string represents an LED - 0 is off and 1 is on.
+image = Image(width, height) # create an empty image of given size
+image = Image(width, height, buffer) # initialises an Image with the specified width and height. The buffer should be an array of length width * height
 
 # methods
-image.get_width() # returns the image's width (most often 5)
-image.get_height() # returns the image's height (most often 5)
-image.set_pixel_value(x, y, value) # sets the pixel value at the specified position (between 0 and 255)
-image.get_pixel_value(x, y) # gets the pixel value at the specified position (between 0 and 255)
+image.clear() # clear all pixels
+image.width() # returns the image's width (most often 5)
+image.height() # returns the image's height (most often 5)
+image.set_pixel(x, y, value) # sets the pixel value at the specified position (between 0 and 255)
+image.get_pixel(x, y) # gets the pixel value at the specified position (between 0 and 255)
 image.shift_left(n) # shifts the picture left 'n' times.
 image.shift_right(n) # shifts the picture right 'n' times.
 image.shift_up(n) # shifts the picture up 'n' times.
 image.shift_down(n) # shifts the picture down 'n' times.
+image.paste(image, x, y, transparent=False) # paste another image to this one at (x,y)
+str(image) # get the string representation of the image
 
 # constants (currently, just lots of images)
-microbit.Image.HEART
-microbit.Image.HEART_SMALL
-microbit.Image.HAPPY
-microbit.Image.SAD
-microbit.Image.CONFUSED
-microbit.Image.ANGRY
-microbit.Image.ASLEEP
-microbit.Image.SURPRISED
-microbit.Image.YES
-microbit.Image.NO
-microbit.Image.CLOCK12 # clock at 12 o' clock
-microbit.Image.CLOCK11
+Image.HEART
+Image.HEART_SMALL
+Image.HAPPY
+Image.SAD
+Image.CONFUSED
+Image.ANGRY
+Image.ASLEEP
+Image.SURPRISED
+Image.YES
+Image.NO
+Image.CLOCK12 # clock at 12 o' clock
+Image.CLOCK11
 ... # many clocks (Image.CLOCKn)
-microbit.Image.CLOCK1 # clock at 1 o'clock
-microbit.Image.ARROW_N
+Image.CLOCK1 # clock at 1 o'clock
+Image.ARROW_N
 ... # arrows pointing N, NE, E, SE, S, SW, W, NW (microbit.Image.ARROW_direction)
-microbit.Image.ARROW_NW
+Image.ARROW_NW
 ```
 
-### `microbit.display` object
+### `display` object
 
 ```python
-microbit.display.image # this is a MicroBitImage object - changes to this will directly affect the display
-microbit.display.set_brightness(int) # sets the brightness of the display (between 0 and 255, inclusive)
-microbit.display.set_display_mode(0 or 1) # chooses whether the display is B&W (0) or Greyscale (1) TODO: this API could be nicer.
-microbit.display.print(string, delay=400) # prints the string to the display one character at a time
-microbit.display.print(MicroBitImage, delay=400) # prints the image to the screen.
-microbit.display.scroll(string, delay=400) # scrolls a string across the display (more exciting than microbit.display.print)
-microbit.display.scroll(MicroBitImage, delay=400, stride=-1) # scrolls an image bigger than 5x5 across the screen
-microbit.display.animate(image, delay, stride, start, wait=True, loop=False)
-microbit.display.clear() # clears the display
+display.image # this is a MicroBitImage object - changes to this will directly affect the display
+display.set_brightness(int) # sets the brightness of the display (between 0 and 255, inclusive)
+display.set_black_and_white() # put in B&W mode
+display.set_greyscale() # put in greyscale mode
+display.print(string, delay=400) # prints the string to the display one character at a time
+display.print(MicroBitImage, delay=400) # prints the image to the screen.
+display.scroll(string, delay=400) # scrolls a string across the display (more exciting than display.print)
+display.scroll(MicroBitImage, delay=400, stride=-1) # scrolls an image bigger than 5x5 across the screen
+display.animate(image, delay, stride, start, wait=True, loop=False)
+display.clear() # clears the display
+```
+
+### `accelerometer` object
+
+```python
+accelerometer.???
+```
+
+### `compass` object
+
+```python
+compass.heading()
+compass.calibrate()
+compass.is_calibrating()
 ```
