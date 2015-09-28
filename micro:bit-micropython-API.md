@@ -14,6 +14,21 @@ panic([error_code]) # makes the micro:bit enter panic mode (this usually happens
 reset() # resets the micro:bit
 ```
 
+### Buttons
+
+There are 2 buttons:
+
+```python
+button_a
+button_b
+```
+
+These are both objects and have the following methods:
+
+```python
+button.is_pressed() # returns True or False
+```
+
 ### Pins
 
 > Provide digital and analog input and output functionality, for the pins in the connector. Some pins are connected internally to the I/O that drives the LED matrix and the buttons. 
