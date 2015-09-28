@@ -131,3 +131,12 @@ compass.calibrate()
 compass.is_calibrating()
 compass.is_calibrated()
 ```
+
+### I2C bus
+
+There is an I2C bus on the micro:bit that is exposed via the `i2c` object.  It has the following methods:
+
+```python
+i2c.read(addr, n, repeat=False) # read n bytes from device with addr; repeat=True means a stop bit won't be sent
+i2c.write(addr, buf, repeat=False) # write buf to device with addr; repeat=True means a stop bit won't be sent
+```
