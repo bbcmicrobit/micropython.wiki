@@ -8,6 +8,7 @@ There are a few functions available directly:
 
 ```python
 random(n) # returns a pseudo-random number between 0 and n-1
+sleep(ms) # sleep for the given number of milliseconds
 running_time() # returns the number of milliseconds since the micro:bit was last switched on.
 panic([error_code]) # makes the micro:bit enter panic mode (this usually happens when the DAL runs out of memory, and causes a sad face to be drawn on the display)
 reset() # resets the micro:bit
