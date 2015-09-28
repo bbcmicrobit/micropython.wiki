@@ -1,6 +1,6 @@
 **Warning:** this API is subject to frequent changes. This page reflects the current micro:bit API in a developer-friendly (but not necessarily kid-friendly) way.
 
-## `microbit` module
+# The microbit module
 
 Everything lives in the `microbit` module.  For ease of use it's recommended to do `from microbit import *`.  The below documentation assumes you have done this.
 
@@ -13,6 +13,8 @@ running_time() # returns the number of milliseconds since the micro:bit was last
 panic([error_code]) # makes the micro:bit enter panic mode (this usually happens when the DAL runs out of memory, and causes a sad face to be drawn on the display)
 reset() # resets the micro:bit
 ```
+
+The rest of the functionality is provided by objects and classes in the microbit module, as described below.
 
 ## Buttons
 
