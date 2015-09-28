@@ -36,9 +36,9 @@ Each of these pins are instances of the MicroBitPin class, which offers the foll
 ```python
 pin.write_digital(value) # value can be 0, 1, False, True
 pin.read_digital() # returns either 1 or 0
-pin.write_analog(value) # value is between 0 and 1023 (or should it be floating point between 0 and 1?)
-pin.read_analog() # returns an integer between 0 and 1023 (or should it be between 0 and 1?)
-pin.set_analog_period_us(int) # sets the period of the PWM output of the pin in microseconds (see https://en.wikipedia.org/wiki/Pulse-width_modulation)
+pin.write_analog(value) # value is between 0 and 1023
+pin.read_analog() # returns an integer between 0 and 1023
+pin.set_analog_period_microseconds(int) # sets the period of the PWM output of the pin in microseconds (see https://en.wikipedia.org/wiki/Pulse-width_modulation)
 pin.is_touched() # returns boolean
 ```
 
@@ -57,13 +57,13 @@ image = Image(width, height, buffer) # initialises an Image with the specified w
 image.clear() # clear all pixels
 image.width() # returns the image's width (most often 5)
 image.height() # returns the image's height (most often 5)
-image.set_pixel(x, y, value) # sets the pixel value at the specified position (between 0 and 255)
-image.get_pixel(x, y) # gets the pixel value at the specified position (between 0 and 255)
+image.set_pixel(x, y, value) # sets the pixel at the specified position (between 0 and 255)
+image.get_pixel(x, y) # gets the pixel at the specified position (between 0 and 255)
 image.shift_left(n) # shifts the picture left 'n' times.
 image.shift_right(n) # shifts the picture right 'n' times.
 image.shift_up(n) # shifts the picture up 'n' times.
 image.shift_down(n) # shifts the picture down 'n' times.
-image.paste(image, x, y, transparent=False) # paste another image to this one at (x,y)
+image.paste(image, x, y, transparent=False) # paste another image to this one at (x,y) [NOT YET IMPLEMENTED]
 str(image) # get the string representation of the image
 
 # constants (currently, just lots of images)
@@ -91,20 +91,21 @@ Image.ARROW_NW
 ```python
 display.image # this is a MicroBitImage object - changes to this will directly affect the display
 display.set_brightness(int) # sets the brightness of the display (between 0 and 255, inclusive)
-display.set_black_and_white() # put in B&W mode
-display.set_greyscale() # put in greyscale mode
+display.set_display_mode(mode) # mode=0 means put in B&W mode, mode=1 means put in greyscale mode [WILL CHANGE]
+display.clear() # clears the display
 display.print(string, delay=400) # prints the string to the display one character at a time
 display.print(MicroBitImage, delay=400) # prints the image to the screen.
 display.scroll(string, delay=400) # scrolls a string across the display (more exciting than display.print)
 display.scroll(MicroBitImage, delay=400, stride=-1) # scrolls an image bigger than 5x5 across the screen
 display.animate(image, delay, stride, start, wait=True, loop=False)
-display.clear() # clears the display
 ```
 
 ### `accelerometer` object
 
 ```python
-accelerometer.???
+accelerometer.get_x() # [WILL CHANGE]
+accelerometer.get_y() # [WILL CHANGE]
+accelerometer.get_z() # [WILL CHANGE]
 ```
 
 ### `compass` object
@@ -113,4 +114,5 @@ accelerometer.???
 compass.heading()
 compass.calibrate()
 compass.is_calibrating()
+compass.is_calibrated()
 ```
