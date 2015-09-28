@@ -14,7 +14,7 @@ panic([error_code]) # makes the micro:bit enter panic mode (this usually happens
 reset() # resets the micro:bit
 ```
 
-### Buttons
+## Buttons
 
 There are 2 buttons:
 
@@ -29,9 +29,25 @@ These are both objects and have the following methods:
 button.is_pressed() # returns True or False
 ```
 
-### Pins
+## The LED display
 
-> Provide digital and analog input and output functionality, for the pins in the connector. Some pins are connected internally to the I/O that drives the LED matrix and the buttons. 
+The LED display is exposed via the `display` object.
+
+```python
+display.image # this is a MicroBitImage object - changes to this will directly affect the display
+display.set_brightness(int) # sets the brightness of the display (between 0 and 255, inclusive)
+display.set_display_mode(mode) # mode=0 means put in B&W mode, mode=1 means put in greyscale mode [WILL CHANGE]
+display.clear() # clears the display
+display.print(string, delay=400) # prints the string to the display one character at a time
+display.print(MicroBitImage, delay=400) # prints the image to the screen.
+display.scroll(string, delay=400) # scrolls a string across the display (more exciting than display.print)
+display.scroll(MicroBitImage, delay=400, stride=-1) # scrolls an image bigger than 5x5 across the screen
+display.animate(image, delay, stride, start, wait=True, loop=False)
+```
+
+## Pins
+
+Provide digital and analog input and output functionality, for the pins in the connector. Some pins are connected internally to the I/O that drives the LED matrix and the buttons. 
 
 Each pin is provided as an object directly in the `microbit` module.  This keeps the API relatively flat, making it very easy to use.
 
@@ -57,7 +73,7 @@ pin.set_analog_period_microseconds(int) # sets the period of the PWM output of t
 pin.is_touched() # returns boolean
 ```
 
-### `microbit.Image` class
+## Images
 
 **Note:** you don't always need to create one of these yourself - you can access the image shown on the display directly with `display.image`. `display.image` is just an instance of `Image`, so you can use all of the same methods.
 
@@ -101,21 +117,9 @@ Image.ARROW_N
 Image.ARROW_NW
 ```
 
-### `display` object
+## The accelerometer
 
-```python
-display.image # this is a MicroBitImage object - changes to this will directly affect the display
-display.set_brightness(int) # sets the brightness of the display (between 0 and 255, inclusive)
-display.set_display_mode(mode) # mode=0 means put in B&W mode, mode=1 means put in greyscale mode [WILL CHANGE]
-display.clear() # clears the display
-display.print(string, delay=400) # prints the string to the display one character at a time
-display.print(MicroBitImage, delay=400) # prints the image to the screen.
-display.scroll(string, delay=400) # scrolls a string across the display (more exciting than display.print)
-display.scroll(MicroBitImage, delay=400, stride=-1) # scrolls an image bigger than 5x5 across the screen
-display.animate(image, delay, stride, start, wait=True, loop=False)
-```
-
-### `accelerometer` object
+The accelerometer is accessed via the `accelerometer` object.
 
 ```python
 accelerometer.get_x() # [WILL CHANGE]
@@ -123,7 +127,9 @@ accelerometer.get_y() # [WILL CHANGE]
 accelerometer.get_z() # [WILL CHANGE]
 ```
 
-### `compass` object
+## The compass
+
+The compass is access via the `compass` object.
 
 ```python
 compass.heading()
