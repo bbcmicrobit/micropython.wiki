@@ -6,7 +6,7 @@ An individual note is specified thus:
 
 `NOTE[octave][:duration]`
 
-For example, `A1:4` refers to the note "A" in octave 1 that lasts for four ticks (a tick is an arbitrary length of time defined by a tempo setting function - see below).
+For example, `A1:4` refers to the note "A" in octave 1 that lasts for four ticks (a tick is an arbitrary length of time defined by a tempo setting function - see below). If the note name `R` is used then it is treated as a rest (silence).
 
 **Note names are case-insensitive.**
 
