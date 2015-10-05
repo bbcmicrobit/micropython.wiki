@@ -16,6 +16,10 @@ For example, if 4 ticks is a crotchet, the following list is crotchet, quaver, q
 
 `['c1:4', 'e:2', 'g', 'c2:4']`
 
+The opening of Beethoven's 5th Symphony would be encoded thus:
+
+`['r3:2', 'g', 'g', 'g', 'eb:8', 'r:2', 'f', 'f', 'f', 'd:8']`
+
 ## Functions
 
 #### `music.set_tempo(ticks=4, bpm=120)`
