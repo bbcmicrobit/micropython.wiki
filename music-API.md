@@ -46,7 +46,7 @@ Plays a note, specified as a string containing the musical DSL defined above (e.
 
 If `wait` is set to `True`, this function is blocking.
 
-#### `music.pitch(pin, frequency, length=None, wait=True)`
+#### `music.pitch(pin, frequency, len=None, wait=True)`
 
 Plays a pitch at the integer frequency given for the specified number of milliseconds. For example, if the frequency is set to 440 and the length to 1000 then we hear a standard concert A for one second.
 
@@ -73,4 +73,4 @@ Resets the state of the following attributes in the following way:
 * ticks = 4
 * bpm = 120
 * duration = 4
-* octave = 3
+* octave = 4
