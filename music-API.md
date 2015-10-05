@@ -10,7 +10,7 @@ For example, `A1:4` refers to the note "A" in octave 1 that lasts for four ticks
 
 **Note names are case-insensitive.**
 
-The `octave` and `duration` parameters are states that carry over to subsequent notes until re-specified.
+The `octave` and `duration` parameters are states that carry over to subsequent notes until re-specified. The default states are `octave = 3` (containing middle C) and `duration = 4` (a crotchet, given the default tempo settings - see below).
 
 For example, if 4 ticks is a crotchet, the following list is crotchet, quaver, quaver, crotchet based arpeggio: 
 
@@ -56,7 +56,7 @@ If no length is given the pitch is played continuously until either the blocking
 
 #### `music.tune(pin, notes, wait=True, loop=False)`
 
-Plays a tune, specified as a list of notes (as defined in the section on the musical DSL, above).
+Plays a tune, specified as a list of notes (as defined in the section on the musical DSL, above). The `reset` method (see below) is tacitly called before the notes are played to reset musical state.
 
 If `wait` is set to `True`, this function is blocking.
 
@@ -65,3 +65,12 @@ If `loop` is set to `True`, the tune repeats until `stop` is called (see below) 
 #### `music.stop(pin)`
 
 Stops all music playback on a given pin.
+
+#### `music.reset()`
+
+Resets the state of the following attributes in the following way:
+
+* ticks = 4
+* bpm = 120
+* duration = 4
+* octave = 3
