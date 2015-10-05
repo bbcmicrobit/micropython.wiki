@@ -16,6 +16,8 @@ reset() # resets the micro:bit
 
 The rest of the functionality is provided by objects and classes in the microbit module, as described below.
 
+Note that the API exposes integers only (ie no floats are needed, but they may be accepted).  We thus use milliseconds for the standard time unit.
+
 ## Buttons
 
 There are 2 buttons:
