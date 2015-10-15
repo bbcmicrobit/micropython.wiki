@@ -1,4 +1,4 @@
-This is the planned music API - we plan to start with an implementation that is purely blocking, as a proof of concept, and then add the wait parameter.
+This is the music API - we plan to start with an implementation that is purely blocking, as a proof of concept, and then add the wait parameter.
 
 ## Musical DSL
 
