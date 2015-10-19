@@ -58,15 +58,15 @@ If `wait` is set to `True`, this function is blocking.
 
 If `loop` is set to `True`, the tune repeats until `stop` is called (see below) or the blocking call is interrupted.
 
-#### `music.pitch(frequency, len=None, pin=microbit.pin0, wait=True)`
+#### `music.pitch(frequency, len=-1, pin=microbit.pin0, wait=True)`
 
 Plays a pitch at the integer frequency given for the specified number of milliseconds. For example, if the frequency is set to 440 and the length to 1000 then we hear a standard concert A for one second.
 
 If `wait` is set to `True`, this function is blocking.
 
-If no length is given the pitch is played continuously until either the blocking call is interrupted or, in the case of a background call, a new frequency is set or `stop` is called (see below).
+If `len` is negative the pitch is played continuously until either the blocking call is interrupted or, in the case of a background call, a new frequency is set or `stop` is called (see below).
 
-#### `music.stop(pin)`
+#### `music.stop(pin=microbit.pin0)`
 
 Stops all music playback on a given pin.
 
