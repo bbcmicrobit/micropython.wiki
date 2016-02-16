@@ -138,4 +138,20 @@ while True:
 
     
 ```
+# Random nickname generator
 
+The fourth example is a random nickname generator based on adjectives for body type and random names 
+It uses the majority of the coding concepts previously looked at except it introduces the **random.choice function**
+
+## Code: 
+```
+import microbit
+
+import random
+
+NameList = ["Dave","Frank","Dorothy","Roger","Tarquin","Simon","Melanie"]
+BodyTypeAdjectiveList = ["Sturdy","Bullnecked","Gangling","Heavy-set","Lanky","Musclebound"]
+while True: 
+    RandomNickname = random.choice(BodyTypeAdjectiveList)+" "+random.choice(NameList)
+    microbit.display.scroll(RandomNickname)
+```
