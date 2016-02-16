@@ -1,8 +1,20 @@
+This is my effort to help :) regards WarksRaspiJam
+
+The first program you ever get started with is the obligatory "hello world". Here is my play on the classic. Entitled....
 
 
 # Hello world, hello...Dave
 
-This does the basic hello world and says a hello to a few more people using a basic list data structure, try it out:
+This does the basic hello world and says a hello to a few more people along the way using a basic list data structure to store the names, try it out:
+
+Key concepts used here are:
+* Lists 
+* Iteration
+* Index
+* Count controlled loops 
+* Accessing values stored in a list 
+* joining together string values 
+* Casting 
 
 ```
 import microbit
