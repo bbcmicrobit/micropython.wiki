@@ -1,0 +1,111 @@
+
+
+# Hello world, hello...Dave
+
+This does the basic hello world and says a hello to a few more people using a basic list data structure, try it out:
+
+```
+import microbit
+
+namesList = ["Dave","Fran","Beth"] #list of 3 names 
+
+index = 0 # count of current location in the loop / list 
+
+microbit.display.scroll("Hello World") # standard
+while index <=2:
+        msg = "Hello "+str(namesList[index]) # cherry on top :)
+        microbit.display.scroll(msg)
+        index = index +1
+```
+
+
+# Testing out using the buttons try this code by creating a test program:
+
+import microbit
+
+while True:
+
+    if microbit.button_a.is_pressed():
+       microbit.display.scroll("This is a ...")
+
+    if microbit.button_b.is_pressed():
+       microbit.display.scroll("....test program")
+
+
+This uses two lists to display some Minecraft blockId's followed by the block name. It does this by using two lists and it prints out the values of each lists after each loop/iteration through the list.
+
+Code
+```
+import microbit
+
+
+
+BlockIdsList = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+
+
+
+BlockNamesList = [
+
+"Air",
+
+"Stone",
+
+"Grass",
+
+"Dirt",
+
+"Cobblestone",
+
+"Wood Planks",
+
+"Sapling",
+
+"Bedrock",
+
+"Water",
+
+"Water Stationary",
+
+"Lava flowing",
+
+"Lava stationary",
+
+"Sand",
+
+"Gravel",
+
+"Gold Ore",
+
+"Iron Ore",
+
+"Coal Ore",
+
+"Wood",
+
+"Leaves",]
+
+
+
+Count = 0
+
+
+
+while True:
+
+    microbit.display.scroll(str(BlockIdsList[Count]))
+
+    microbit.sleep(1000)
+
+    microbit.display.scroll(str(BlockNamesList[Count]))
+
+    Count = Count +1
+
+    
+
+    if Count == 19:
+
+        Count = 0
+
+    
+```
+
