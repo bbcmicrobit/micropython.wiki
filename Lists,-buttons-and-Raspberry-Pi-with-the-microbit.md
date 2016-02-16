@@ -64,7 +64,7 @@ This third program makes use of two lists and uses two lists to display some Min
 * Casting 
 
 
-Code
+## Code
 ```
 import microbit
 
