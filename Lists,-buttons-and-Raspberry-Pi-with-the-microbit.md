@@ -7,7 +7,7 @@ The first program you ever get started with is the obligatory "hello world". Her
 
 This does the basic hello world and says a hello to a few more people along the way using a basic list data structure to store the names, try it out:
 
-Key concepts used here are:
+## Key concepts used here are:
 * Lists 
 * Iteration
 * Index
@@ -16,6 +16,7 @@ Key concepts used here are:
 * joining together string values 
 * Casting 
 
+## Code
 ```
 import microbit
 
@@ -30,9 +31,16 @@ while index <=2:
         index = index +1
 ```
 
+# This is a test program 
 
-# Testing out using the buttons try this code by creating a test program:
+The second example uses the 'a' and 'b' buttons to print out messages to screen. 
 
+Testing out using the buttons try this code by creating a test program:
+
+
+## Code:
+
+```
 import microbit
 
 while True:
@@ -44,7 +52,17 @@ while True:
        microbit.display.scroll("....test program")
 
 
-This uses two lists to display some Minecraft blockId's followed by the block name. It does this by using two lists and it prints out the values of each lists after each loop/iteration through the list.
+# Minecraft block Id and block name scroller.
+This third program makes use of two lists and uses two lists to display some Minecraft block id's followed by the block name. It uses two lists and it prints out the values of each list after each loop/iteration through the list. Have a go a
+
+## Key concepts used here are:
+* Multiple lists
+* Iteration
+* Index
+* Infinite loops 
+* Accessing values stored in two lists 
+* Casting 
+
 
 Code
 ```
