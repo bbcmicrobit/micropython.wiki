@@ -93,7 +93,7 @@ Make sure you have **four spaces** at the start of the ```display.scroll``` line
 
 >Python uses these spaces - called **indents** - to tell it which lines of code belong together, such as in a loop. Any instructions you put after ```while.True:``` with 4 spaces at the start will run forever.
 
-> If you get the spaces wrong you may see a debugging message scroll across the screen of your MicroBit. Make a note of any line numbers it gives you - these can be useful for finding the problem.
+> If you get the number of spaces wrong or type the wrong thing you may see a **debugging message** scroll across the screen of your MicroBit. Make a note of any line numbers it gives you - these can be useful for finding the bugs and squishing them.
 
 You should see your message now keeps scrolling across the MicroBit.
 
