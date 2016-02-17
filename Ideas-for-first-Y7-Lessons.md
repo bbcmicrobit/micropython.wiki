@@ -36,7 +36,7 @@ Tick off each step as you go.
 
 ## Step 1: Open Mu
 
-Open Mu on your computer and start typing this code in. Use your own name instead of Sam (unless your name **is** Sam!).
+Open Mu on your computer and start typing this code in. Use your own name instead of Sam (unless your name **is** Sam!)
 
 ```
 from microbit import*
@@ -137,7 +137,7 @@ while True:
 ***
 
 
-## Step 6: using buttons.
+## Step 6: Using buttons.
 
 Your MicroBit has two buttons on the front called A and B - and we can use them in our Python programs to make things happen:
 
@@ -202,7 +202,7 @@ while True:
 ***
 
 
-## Step 9: Free code!
+## Step 9: Free code.
 
 See what you can create - mix up button pushes, touch sensors, pictures and scrolling messages to make your own machine that does whatever you want.
 
@@ -210,7 +210,7 @@ See what you can create - mix up button pushes, touch sensors, pictures and scro
 ***
 
 
-## Step 10: Review
+## Step 10: Review.
 
 Q1. What Python command puts a picture on the MicroBit screen?
 
