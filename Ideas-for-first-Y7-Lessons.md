@@ -121,6 +121,17 @@ while True:
 
 Then try changing the picture name. Try SAD, HEART, MEH, RABBIT, COW, DUCK, SWORD, GIRAFFE, TARGET, HOUSE, TORTOISE, UMBRELLA, SNAKE, SKULL, BUTTERFLY, TSHIRT, XMAS, STICKFIGURE, MUSIC_CROTCHET, CHESSBOARD, YES, NO, CONFUSED, ANGRY, ARROW_N, ARROW_S, ARROW_E, ARROW_W, ARROW_SE
 
+You can have more than one picture. Use the ```sleep(1000)``` instruction to pause your MicroBit for 1 second. (The number is milliseconds, or thousandths of a second - try changing it to 500 and see what happens).
+
+```
+from microbit import *  
+
+while True:
+    display.show(Image.HAPPY)
+    sleep(1000)
+    display.show(Image.SAD)
+    sleep(1000)
+```
 
 ***
 
