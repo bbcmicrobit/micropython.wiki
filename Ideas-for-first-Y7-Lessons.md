@@ -6,7 +6,7 @@ Bit of a brain dump about where I was thinking of going with my Y7 lesson planni
 2) REPL on Windows requires drivers which may or may not be installable due to local IT support issues etc.
 I want to keep it simple.
 
-* Lesson 1: LO to learn basics of Mu editor. Introduce device with v simple project a bit like http://www.suppertime.co.uk/blogmywiki/2016/02/simple-microbit-python-demo/ but without sound - scrolling text 'Hello I am MicroBit, I belong to Sam' - customise their own name. Trigger text and built-in images by buttons A & B, touch buttons and shake. Get chn to experiment with different pre-defined images and events. Also teaches while True loop, draw parallel with 'forever' block in Scratch.
+* Lesson 1: (see below) LO to learn basics of Mu editor. Introduce device with v simple project a bit like http://www.suppertime.co.uk/blogmywiki/2016/02/simple-microbit-python-demo/ but without sound - scrolling text 'Hello I am MicroBit, I belong to Sam' - customise their own name. Trigger text and built-in images by buttons A & B, touch buttons and shake. Get chn to experiment with different pre-defined images and events. Also teaches while True loop, draw parallel with 'forever' block in Scratch.
 Possible activity sheet here: http://www.suppertime.co.uk/blogmywiki/wp-content/uploads/2016/02/Y7-Microbit-Lesson-1.pdf 
 
 * Lesson 2: something with graphics - animations, using pre-defined images at first - e.g. faces whose expressions change depending on button pushes or shakes. Extn: define own images, own animations.
@@ -17,7 +17,7 @@ Possible activity sheet here: http://www.suppertime.co.uk/blogmywiki/wp-content/
 
 ***
 
-# MicroBit lesson 1: Introduction
+(# MicroBit-lesson-1:-Introduction)
 ## LO: To program your MicroBit using the Mu editor.
 
 Today we’re going to start using our BBC MicroBits, learning how to use an app called **Mu** to program them on our computers, and learn a bit about the **Python programming language** too. Tick off each step as you go.
