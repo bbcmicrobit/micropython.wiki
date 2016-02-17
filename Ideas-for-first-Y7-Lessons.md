@@ -17,7 +17,7 @@ Possible activity sheet here: http://www.suppertime.co.uk/blogmywiki/wp-content/
 
 ***
 
-(# MicroBit-lesson-1:-Introduction)
+# MicroBit lesson1: Introduction
 ## LO: To program your MicroBit using the Mu editor.
 
 Today we’re going to start using our BBC MicroBits, learning how to use an app called **Mu** to program them on our computers, and learn a bit about the **Python programming language** too. Tick off each step as you go.
