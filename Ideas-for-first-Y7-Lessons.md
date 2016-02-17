@@ -67,6 +67,8 @@ A few things should happen:
 
 Unlike the IDLE Python editor you may have used before, Mu doesn’t force you to save your code every time you run it, so let’s save it now. Click on the **Save** button and give the file a useful name like **Sam-Microbit1**
 
+Remember to **keep saving** your code when you make changes.
+
 **Congratulations - you have now programmed your BBC MicroBit using Python!**
 
 
