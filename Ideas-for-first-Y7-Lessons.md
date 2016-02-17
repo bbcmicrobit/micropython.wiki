@@ -20,6 +20,14 @@ Encourage chn to come up with their own game name and narrative within the same 
 
 ***
 
+## Resources
+
+You can download the Mu editor for Windows, Mac OS X and Linux here: https://github.com/ntoll/mu 
+
+The documentation for MicroPython on the BBC MicroBit is here: http://microbit-micropython.readthedocs.org/en/latest/index.html
+
+***
+
 # Lesson 1: Introducing Mu and MicroBit
 ## LO: To program your MicroBit using the Mu editor.
 
