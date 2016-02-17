@@ -24,7 +24,14 @@ Possible activity sheet here: http://www.suppertime.co.uk/blogmywiki/wp-content/
 
 >written by Giles Booth / @blogmywiki - contributions, suggestions welcome
 
-Today we’re going to start using our BBC MicroBits, learning how to use an app called **Mu** to program them on our computers, and learn a bit about the **Python programming language** too. Tick off each step as you go.
+Today we’re going to
+
+* start using our **BBC MicroBits**
+* learn how to use an app on our computers called **Mu** to program the MicroBit
+* learn a bit about the **Python programming language**
+* find out how to use some of the MicroBit's **input and output** features.
+
+Tick off each step as you go.
 
 ## Step 1: Open Mu
 
