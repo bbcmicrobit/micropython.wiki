@@ -34,7 +34,7 @@ from microbit import*
 display.scroll('Hello I am Microbit. I belong to Sam.')
 ```
 
-All our programs for the MicroBit will start from ```microbit import*``` - this tells Python that we're going to use some special instructions for using input and output parts of your MicroBit like the buttons and LED display. 
+All our programs for the MicroBit will start with the line ```microbit import*``` - this tells Python that we're going to use some special instructions for using input and output parts of your MicroBit like the buttons and LED display. 
 
 ![Mu Python editor window](http://suppertime.co.uk/media/images/L1-01-typing.png)
 
