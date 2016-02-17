@@ -27,11 +27,11 @@ Today we’re going to start using our BBC MicroBits, learning how to use an app
 Open Mu on your computer and start typing this code in. Use your own name instead of Sam (unless your name is Sam!).
 
 ```
-from microbit import*  
+from microbit import*
 
 display.scroll('Hello I am Microbit. I belong to Sam.')
+```
 
- ```
 
 ***
 
