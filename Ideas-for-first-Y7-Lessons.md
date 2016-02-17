@@ -32,6 +32,8 @@ from microbit import*
 display.scroll('Hello I am Microbit. I belong to Sam.')
 ```
 
+All our programs for the MicroBit will start from ```microbit import*``` - this tells Python that we're going to use some special instructions for using input and output parts of your MicroBit like the buttons and LED display. 
+
 ![Mu Python editor window](http://suppertime.co.uk/media/images/L1-01-typing.png)
 
 ***
@@ -39,7 +41,9 @@ display.scroll('Hello I am Microbit. I belong to Sam.')
 
 ## Step 2: Send the code to the MicroBit.
 
-Plug your MicroBit in to one of the spare USB sockets on your computer. You may see a message asking of you want to allow your computer to access it. You should choose ‘allow read and write access’. Click on the ‘Flash’ button on the Mu toolbar:
+Plug your MicroBit in to one of the spare USB sockets on your computer. Your MicroBit will probably have some code on it already and spring to life. We're going to write over the code that's already on it with our own code.
+
+You may see a message on your computer asking if you want to allow your computer to access it. You should choose ‘allow read and write access’. Click on the ‘Flash’ button on the Mu toolbar:
 
 A few things should happen:
 
@@ -79,7 +83,9 @@ while True:
 
 Make sure you have four spaces at the start of the ```display.scroll``` line and spell **True** with a capital letter T.
 
-Python uses these spaces - called **indents** - to tell it which lines of code belong together, such as in a loop. Any instructions you put after ```while.True:``` with 4 spaces at the start will run forever.
+>Python uses these spaces - called **indents** - to tell it which lines of code belong together, such as in a loop. Any instructions you put after ```while.True:``` with 4 spaces at the start will run forever.
+
+> If you get the spaces wrong you may see a debugging message scroll across the screen of your MicroBit. Make a note of any line numbers it gives you - these can be useful for finding the problem.
 
 You should see your message now keeps scrolling across the MicroBit.
 
