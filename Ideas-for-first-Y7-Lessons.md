@@ -20,6 +20,8 @@ Possible activity sheet here: http://www.suppertime.co.uk/blogmywiki/wp-content/
 # Lesson 1: Introducing Mu and MicroBit
 ## LO: To program your MicroBit using the Mu editor.
 
+by @blogmywiki
+
 Today we’re going to start using our BBC MicroBits, learning how to use an app called **Mu** to program them on our computers, and learn a bit about the **Python programming language** too. Tick off each step as you go.
 
 ## Step 1: Open Mu
@@ -45,7 +47,7 @@ Plug your MicroBit in to one of the spare USB sockets on your computer. Your Mic
 
 You may see a message on your computer asking if you want to allow your computer to access it. You should choose ‘allow read and write access’.
 
-Click on the ‘Flash’ button on the Mu toolbar:
+Click on the **Flash** button on the Mu toolbar:
 
 A few things should happen:
 
@@ -61,7 +63,7 @@ A few things should happen:
 
 ## Step 3: Save your code.
 
-Unlike the IDLE editor we used before, Mu doesn’t force you to save your code every time you run it, so let’s save it now. Click on the Save button and give the file a useful name like **Sam-Microbit1**
+Unlike the IDLE editor we used before, Mu doesn’t force you to save your code every time you run it, so let’s save it now. Click on the **Save** button and give the file a useful name like **Sam-Microbit1**
 
 **Congratulations - you have now programmed your BBC MicroBit using Python!**
 
