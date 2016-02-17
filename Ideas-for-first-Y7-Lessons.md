@@ -32,6 +32,7 @@ from microbit import*
 display.scroll('Hello I am Microbit. I belong to Sam.')
 ```
 
+![Mu Python editor window](http://suppertime.co.uk/media/images/L1-01-typing.png)
 
 ***
 
@@ -46,6 +47,8 @@ A few things should happen:
 * You should see a message pop up on your computer screen. 
 * Most importantly, you should see your message scrolling across the red LED lights on your MicroBit!
 
+
+![Pressing Flash button on Mu toolbar](http://suppertime.co.uk/media/images/L1-02-flash.png)
 
 ***
 
