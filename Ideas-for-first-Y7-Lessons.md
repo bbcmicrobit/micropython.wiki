@@ -16,6 +16,7 @@ Possible activity sheet here: http://www.suppertime.co.uk/blogmywiki/wp-content/
 * Lesson 4: build a graphical game, possibly something based on http://www.suppertime.co.uk/blogmywiki/2016/02/tilty/ - may be a simple draw program to start with, then add game elements. Extn: add more levels, make game more challenging, improve game play.
 
 * Lesson 5: Build a more advanced game like Kettle Run? http://www.suppertime.co.uk/blogmywiki/2016/02/kettle-run/ and https://github.com/blogmywiki/kettle_run 
+Encourage chn to come up with their own game name and narrative within the same basic format of a slalom - remember device can be rotated 90 degrees to fly up/down rather than left/right. Chn customise game with own messages, icons, pictures, sounds etc.
 
 ***
 
