@@ -83,7 +83,7 @@ while True:
 
 ```
 
-Make sure you have four spaces at the start of the ```display.scroll``` line and spell **True** with a capital letter T.
+Make sure you have **four spaces** at the start of the ```display.scroll``` line, spell **True** with a capital letter T and don't forget the colon at the end of ```True:```
 
 >Python uses these spaces - called **indents** - to tell it which lines of code belong together, such as in a loop. Any instructions you put after ```while.True:``` with 4 spaces at the start will run forever.
 
