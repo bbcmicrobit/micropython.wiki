@@ -24,12 +24,13 @@ Today we’re going to start using our BBC MicroBits, learning how to use an app
 
  ## Step 1: Open Mu
 
-Open Mu on your computer (All Programs > Microbit > Mu) and start typing this code in. Use your own name instead of Sam (unless your name is Sam!).
+Open Mu on your computer and start typing this code in. Use your own name instead of Sam (unless your name is Sam!).
 
 ```
 from microbit import*  
 
 display.scroll('Hello I am Microbit. I belong to Sam.')
+
  ```
 
 ***
@@ -70,6 +71,7 @@ from microbit import *
 
 while True:
     display.scroll('Hello I am MicroBit. I belong to Sam.')
+
 ```
 
 Make sure you have four spaces at the start of the ```display.scroll``` line and spell **True** with a capital letter T.
@@ -90,6 +92,7 @@ from microbit import *
 
 while True:
     display.show(Image.HAPPY)
+
 ```
 
 Then try changing the picture. Try SAD, HEART, MEH, RABBIT, COW, DUCK, SWORD, GIRAFFE, TARGET, HOUSE, TORTOISE, UMBRELLA, SNAKE, SKULL, BUTTERFLY, TSHIRT, XMAS, STICKFIGURE, MUSIC_CROTCHET, CHESSBOARD, YES, NO, CONFUSED, ANGRY, ARROW_N, ARROW_S, ARROW_E, ARROW_W, ARROW_SE
@@ -110,6 +113,7 @@ while True:
         display.show(Image.PACMAN)
     if button_b.is_pressed():
         display.show(Image.GHOST)
+
 ```
 
 Be careful with your indents! Some lines have 4 spaces at the start, some have 8 - and some have no spaces at all.
@@ -134,6 +138,7 @@ while True:
         display.show(Image.GHOST)
     if accelerometer.was_gesture('shake'):
         display.show(Image.SURPRISED)
+
 ```
 
 ***
@@ -155,6 +160,7 @@ while True:
         display.show(Image.SURPRISED)
     if pin1.is_touched():
         display.show(Image.HEART)
+
 ```
 
 ***
