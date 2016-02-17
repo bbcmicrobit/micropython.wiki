@@ -22,7 +22,7 @@ Possible activity sheet here: http://www.suppertime.co.uk/blogmywiki/wp-content/
 
 Today we’re going to start using our BBC MicroBits, learning how to use an app called **Mu** to program them on our computers, and learn a bit about the **Python programming language** too. Tick off each step as you go.
 
- ## Step 1: Open Mu
+## Step 1: Open Mu
 
 Open Mu on your computer and start typing this code in. Use your own name instead of Sam (unless your name is Sam!).
 
