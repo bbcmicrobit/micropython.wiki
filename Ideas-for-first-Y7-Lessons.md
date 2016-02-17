@@ -43,7 +43,9 @@ All our programs for the MicroBit will start from ```microbit import*``` - this 
 
 Plug your MicroBit in to one of the spare USB sockets on your computer. Your MicroBit will probably have some code on it already and spring to life. We're going to write over the code that's already on it with our own code.
 
-You may see a message on your computer asking if you want to allow your computer to access it. You should choose ‘allow read and write access’. Click on the ‘Flash’ button on the Mu toolbar:
+You may see a message on your computer asking if you want to allow your computer to access it. You should choose ‘allow read and write access’.
+
+Click on the ‘Flash’ button on the Mu toolbar:
 
 A few things should happen:
 
