@@ -23,6 +23,7 @@ Encourage chn to come up with their own game name and narrative within the same 
 ## Resources
 
 You can download the Mu editor for Windows, Mac OS X and Linux here: https://github.com/ntoll/mu 
+It is all you need to start programming a MicroBit in Python.
 
 The documentation for MicroPython on the BBC MicroBit is here: http://microbit-micropython.readthedocs.org/en/latest/index.html
 
