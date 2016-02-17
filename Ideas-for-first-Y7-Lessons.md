@@ -15,6 +15,8 @@ Possible activity sheet here: http://www.suppertime.co.uk/blogmywiki/wp-content/
 
 * Lesson 4: build a graphical game, possibly something based on http://www.suppertime.co.uk/blogmywiki/2016/02/tilty/ - may be a simple draw program to start with, then add game elements. Extn: add more levels, make game more challenging, improve game play.
 
+* Lesson 5: Build a more advanced game like Kettle Run? http://www.suppertime.co.uk/blogmywiki/2016/02/kettle-run/ and https://github.com/blogmywiki/kettle_run 
+
 ***
 
 # Lesson 1: Introducing Mu and MicroBit
@@ -51,9 +53,9 @@ Click on the **Flash** button on the Mu toolbar:
 
 A few things should happen:
 
-* The yellow light on the back of your MicroBit should flash. 
-* You should see a message pop up on your computer screen. 
-* Most importantly, you should see your message scrolling across the red LED lights on your MicroBit!
+* The yellow light on the back of your MicroBit should flash.  This means your computer is talking to your MicroBit.
+* You should see a message pop up on your computer screen to say the program is being 'flashed'.
+* Most importantly, after a few seconds you should see your message scrolling across the red LED lights on your MicroBit!
 
 
 ![Pressing Flash button on Mu toolbar](http://suppertime.co.uk/media/images/L1-02-flash.png)
@@ -63,7 +65,7 @@ A few things should happen:
 
 ## Step 3: Save your code.
 
-Unlike the IDLE editor we used before, Mu doesn’t force you to save your code every time you run it, so let’s save it now. Click on the **Save** button and give the file a useful name like **Sam-Microbit1**
+Unlike the IDLE Python editor you may have used before, Mu doesn’t force you to save your code every time you run it, so let’s save it now. Click on the **Save** button and give the file a useful name like **Sam-Microbit1**
 
 **Congratulations - you have now programmed your BBC MicroBit using Python!**
 
