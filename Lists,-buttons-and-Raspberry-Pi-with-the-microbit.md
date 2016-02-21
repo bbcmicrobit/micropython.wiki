@@ -179,3 +179,63 @@ while True:
         display.scroll(msg)#show the text 
         
 ```
+
+#Shake the bit, display a random picture
+This basically allows you to shake the microbit and this will randomly display one of the library of images. N.B. I have only implemented a few to give a brief idea :)
+ 
+#Concepts covered:
+* Lists 
+* Functions 
+* Loops 
+* Accelerometer
+* Random library
+*Conditional statements 
+ 
+##Code
+```
+from microbit import *
+import random
+
+"""
+List of  possible pictures not sure if it is exhaustive, stored as string so they can be stored in a list
+this process is called casting. 
+"""
+PicNamesList = [str(Image.SAD),str(Image.HEART),str(Image.MEH),str(Image.RABBIT),str(Image.COW)]
+
+#other possible images I've not included as it is OTT for an example :)
+#Image.DUCK, Image.SWORD, Image.GIRAFFE, Image.TARGET, Image.HOUSE, Image.TORTOISE, Image.UMBRELLA,
+#Image.SNAKE, Image.SKULL, Image.BUTTERFLY, Image.TSHIRT, Image.XMAS, Image.STICKFIGURE,
+#Image.MUSIC_CROTCHET, Image.CHESSBOARD, Image.YES, Image.NO, Image.CONFUSED, Image.ANGRY,
+#Image.ARROW_N, Image.ARROW_S, Image.ARROW_E, Image.ARROW_W, Image.ARROW_SE]
+
+"""
+I have created a function that groups the code and makes the final program much cleaner
+it basically:
+*imports the list as a parameter
+*creates a temp variable which stores the string representation of the image randomly selected 
+*then uses if and elif statements to check which image it should display on microbit
+"""
+
+def checkWhichImageIAm(PicNamesList):
+    chosenImage = random.choice(PicNamesList)
+    if chosenImage == str(Image.SAD):
+        display.show(Image.SAD)
+    elif chosenImage == str(Image.HEART):
+        display.show(Image.HEART)
+    elif chosenImage == str(Image.MEH):
+        display.show(Image.MEH)
+    elif chosenImage == str(Image.RABBIT):
+        display.show(Image.RABBIT)
+    elif chosenImage == str(Image.COW):
+        display.show(Image.COW)
+    #you can implement every image if you want to....
+    
+    
+while True:
+    if accelerometer.was_gesture('shake'):# if shaken then
+        checkWhichImageIAm(PicNamesList)# run check which image am I function
+        
+    
+```
+
+ 
