@@ -155,3 +155,27 @@ while True:
     RandomNickname = random.choice(BodyTypeAdjectiveList)+" "+random.choice(NameList)
     microbit.display.scroll(RandomNickname)
 ```
+
+
+#Dice roller
+This simple dice simulation introduces the accelerometer and how to use it to randomly simulate a 6 sided dice.
+
+##Code
+```
+from microbit import *
+import random
+
+DiceNumbers = [1,2,3,4,5,6]#List of 6 possible numbers
+
+while True:
+    if accelerometer.was_gesture('shake'):# if shaken then
+    
+        """create a string variable which puts out an intro message and joins it
+        with a random number from the DiceNumbers list
+        #cast the number to string so it can be displayed  
+        """
+        
+        msg = "You rolled.. "+str(random.choice(DiceNumbers))
+        display.scroll(msg)#show the text 
+        
+```
